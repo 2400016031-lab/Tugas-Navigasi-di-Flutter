@@ -1,0 +1,19 @@
+name: reminder_tugas
+description: Aplikasi Reminder Tugas - Tugas Teknologi Mobile
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  intl: ^0.20.2       # Untuk format tanggal (DateFormat)
+  flutter_localizations:
+    sdk: flutter      # Untuk date picker dalam Bahasa Indonesia
+
+flutter:
+  uses-material-design: true
